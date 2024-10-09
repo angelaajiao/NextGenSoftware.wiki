@@ -1,6 +1,7 @@
 **REQUISITOS**
 
 REQUISITOS RESTAURANTE
+
 Dar de alta el menú (para ello, el menú debe ser creado previamente)
 Modificar menú
 
