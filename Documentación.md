@@ -19,3 +19,15 @@ Realizar pedidos para ello, cliente deberá introducir los datos de entrega.
 Dentro de cliente, esto debe hacer el sistema:
 - Seleccionar repartidor según los datos introducidos
 - Notificar al repartidor
+
+REQUISITOS REPARTIDOR
+
+Registrar recogida del pedido
+
+Registrar entrega del pedido
+
+Dentro del repartidor, el sistema debe hacer:
+- Notificar al repartidor de un nuevo servicio
+- Almacenar los datos de recogida y entrega, y calcular la eficiencia de los repartidores.
+
+
