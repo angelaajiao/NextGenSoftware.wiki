@@ -30,4 +30,9 @@ Dentro del repartidor, el sistema debe hacer:
 - Notificar al repartidor de un nuevo servicio
 - Almacenar los datos de recogida y entrega, y calcular la eficiencia de los repartidores.
 
+REQUISITOS USUARIO ANONIMO
+
+- Registrar como Cliente, Restaurante o Repartidor.
+- Autenticarse para realizar cualquier operación adicional.
+
 
