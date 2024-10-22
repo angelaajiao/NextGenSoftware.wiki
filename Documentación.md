@@ -32,7 +32,10 @@ Dentro del repartidor, el sistema debe hacer:
 
 REQUISITOS USUARIO ANONIMO
 
-- Registrar como Cliente, Restaurante o Repartidor.
-- Autenticarse para realizar cualquier operación adicional.
+Registrar como Cliente, Restaurante o Repartidor.
+
+Autenticarse para realizar cualquier operación adicional.
+
+
 
 
