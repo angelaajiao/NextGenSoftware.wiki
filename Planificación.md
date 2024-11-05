@@ -34,7 +34,7 @@ Obteniendo las siguientes ventajas:
   - **Tareas Completadas:**
     - Implementación de la capa Persistencia.
     - Creación de las tablas Cliente, Repartidor y Restaurante.
-    - Realización de las vistas html.
+    - Realización de las vistas html. 
 
 ### Plan de Iteraciones
 Cada sprint comienza con una reunión que combina la revisión del sprint anterior y la planificación del próximo. En esta reunión, se presentan los elementos del backlog que se han completado, permitiendo a los interesados brindar retroalimentación sobre el trabajo realizado. Al mismo tiempo, se establecen los objetivos y se seleccionan las tareas a abordar en el siguiente sprint. Durante este proceso, todos los miembros del equipo comprenden las tareas asignadas y se definen los criterios de aceptación para cada historia de usuario, asegurando que todos estén alineados con las expectativas.
