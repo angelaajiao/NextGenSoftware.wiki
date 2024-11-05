@@ -1,5 +1,3 @@
-[Requisitos del Sistema](Requisitos)
-
 # NextGentSoftware
 
 Este proyecto desarrolla un sistema para la gestión de pedidos y repartos de comida a domicilio, permitiendo que clientes, restaurantes y repartidores interactúen de manera eficiente y organizada.
@@ -13,7 +11,7 @@ El sistema de reparto a domicilio tiene como objetivo facilitar y optimizar la e
 - **Cliente**: Realización de pedidos, selección de restaurantes, favoritos y gestión de la entrega.
 - **Repartidor**: Recepción de notificaciones para la recogida y entrega de pedidos, registro de cada etapa.
 
-## Estructura de la Wiki
+## Estructura 
 - **[Implementación](Implementación)**: Detalles sobre cómo se ha implementado el sistema, tecnologías utilizadas, y organización del código.
 - **[Planificación](Planificación)**: Información sobre el proceso de desarrollo, cronograma, y objetivos de cada fase.
 - **[Requisitos](Requisitos)**: Lista de requisitos funcionales y no funcionales, además de los roles y casos de uso.
