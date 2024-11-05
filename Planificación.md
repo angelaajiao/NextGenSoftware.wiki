@@ -32,7 +32,7 @@ Obteniendo las siguientes ventajas:
   - **Fechas:** 29/10/2024 - 5/11/2024
   - **Objetivos:** Implementar la capa Persistencia, crear las tablas de Cliente, Repartidor y Restaurante, y realizar las vistas html.
   - **Tareas Completadas:**
-    - Creación de la Base de Datos.
+    - Implementación de la capa Persistencia.
     - Creación de las tablas Cliente, Repartidor y Restaurante.
     - Realización de las vistas html.
 
