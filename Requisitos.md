@@ -1,40 +1,41 @@
-**REQUISITOS**
 
-REQUISITOS RESTAURANTE
 
-Dar de alta el menú (para ello, el menú debe ser creado previamente)
+# REQUISITOS RESTAURANTE
 
-Modificar menú
+**Requisitos funcionales**
 
-REQUISITOS CLIENTE
+- Dar de alta el menú (para ello, el menú debe ser creado previamente)
+- Modificar menú
 
-Buscar restaurante (aquí el cliente tiene que poder marcar un restaurante como fav y se añade a la lista de favoritos)
+# REQUISITOS CLIENTE
 
-Seleccionar restaurante
+**Requisitos funcionales**
 
-Seleccionar menu
+- Buscar restaurante (aquí el cliente tiene que poder marcar un restaurante como fav y se añade a la lista de favoritos)
+- Seleccionar restaurante
+- Seleccionar menu
+- Realizar pedidos(el cliente deberá introducir los datos de entrega)
 
-Realizar pedidos para ello, cliente deberá introducir los datos de entrega.
+**Requisitos no funcionales**
 
-Dentro de cliente, esto debe hacer el sistema:
 - Seleccionar repartidor según los datos introducidos
 - Notificar al repartidor
 
-REQUISITOS REPARTIDOR
+# REQUISITOS REPARTIDOR
+**Requisitos funcionales**
 
-Registrar recogida del pedido
+- Registrar recogida del pedido
+- Registrar entrega del pedido
 
-Registrar entrega del pedido
-
-Dentro del repartidor, el sistema debe hacer:
+**Requisitos no funcionales**
 - Notificar al repartidor de un nuevo servicio
 - Almacenar los datos de recogida y entrega, y calcular la eficiencia de los repartidores.
 
-REQUISITOS USUARIO ANONIMO
+# REQUISITOS USUARIO ANÓNIMO
+**Requisitos funcionales**
 
-Registrar como Cliente, Restaurante o Repartidor.
-
-Autenticarse para realizar cualquier operación adicional.
+- Registrar como Cliente, Restaurante o Repartidor.
+- Autenticarse para realizar cualquier operación adicional.
 
 
 
