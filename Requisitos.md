@@ -1,13 +1,13 @@
 
 
-# REQUISITOS RESTAURANTE
+## Restaurante
 
 **Requisitos funcionales**
 
 - Dar de alta el menú (para ello, el menú debe ser creado previamente)
 - Modificar menú
 
-# REQUISITOS CLIENTE
+## Cliente
 
 **Requisitos funcionales**
 
@@ -21,7 +21,7 @@
 - Seleccionar repartidor según los datos introducidos
 - Notificar al repartidor
 
-# REQUISITOS REPARTIDOR
+## Repartidor
 **Requisitos funcionales**
 
 - Registrar recogida del pedido
@@ -31,7 +31,7 @@
 - Notificar al repartidor de un nuevo servicio
 - Almacenar los datos de recogida y entrega, y calcular la eficiencia de los repartidores.
 
-# REQUISITOS USUARIO ANÓNIMO
+## Usuario anónimo
 **Requisitos funcionales**
 
 - Registrar como Cliente, Restaurante o Repartidor.
