@@ -1,5 +1,5 @@
 # Introducción
 
 
-[Ver Requisitos del Sistema](Requisitos#requisitos-del-sistema)
+[Ver Requisitos del Sistema](Requisitos)
 
