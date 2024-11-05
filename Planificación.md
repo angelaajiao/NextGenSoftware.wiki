@@ -27,8 +27,14 @@ Obteniendo las siguientes ventajas:
   - **Objetivos:** Crear la Base de Datos y las tablas
   - **Tareas Completadas:**
     - Creación de la Base de Datos
-
-
+   
+- **Sprint 4:**
+  - **Fechas:** 29/10/2024 - 5/11/2024
+  - **Objetivos:** Implementar la capa Persistencia, crear las tablas de Cliente, Repartidor y Restaurante, y realizar las vistas html.
+  - **Tareas Completadas:**
+    - Creación de la Base de Datos.
+    - Creación de las tablas Cliente, Repartidor y Restaurante.
+    - Realización de las vistas html.
 
 ### Plan de Iteraciones
 Cada sprint comienza con una reunión que combina la revisión del sprint anterior y la planificación del próximo. En esta reunión, se presentan los elementos del backlog que se han completado, permitiendo a los interesados brindar retroalimentación sobre el trabajo realizado. Al mismo tiempo, se establecen los objetivos y se seleccionan las tareas a abordar en el siguiente sprint. Durante este proceso, todos los miembros del equipo comprenden las tareas asignadas y se definen los criterios de aceptación para cada historia de usuario, asegurando que todos estén alineados con las expectativas.
