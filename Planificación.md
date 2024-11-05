@@ -17,15 +17,17 @@ Obteniendo las siguientes ventajas:
   
 - **Sprint 2:**
   - **Fechas:** 14/10/2024 - 21/10/2024
-  - **Objetivos:** 
+  - **Objetivos:** Implementar las entidades y los gestores y la capa de persistencia
   - **Tareas Completadas:**
-   
+    - Implementación de los gestores y las entidades.
 
+   
 - **Sprint 3:**
   - **Fechas:** 22/10/2024 - 28/10/2024
-  - **Objetivos:**
+  - **Objetivos:** Crear la Base de Datos y las tablas
   - **Tareas Completadas:**
-  
+    - Creación de la Base de Datos
+
 
 
 ### Plan de Iteraciones
