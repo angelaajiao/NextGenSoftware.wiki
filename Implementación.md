@@ -7,7 +7,7 @@ El sistema sigue una arquitectura en capas, diseñada para separar las responsab
 
 ## Estructura del Código
 
-### Descripción de Carpetas Principales
+## Descripción de Carpetas Principales
 
 ## Descripción de Módulos Clave
 
