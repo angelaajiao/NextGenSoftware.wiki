@@ -72,21 +72,12 @@ NextGenSoftware/
 ├── .gitignore               
 └── README.md  
 
-## Descripción de Carpetas Principales
-
-## Descripción de Módulos Clave
-
 ## Base de Datos
 La base de datos en Derby está estructurada para almacenar toda la información necesaria para el funcionamiento del sistema. A continuación, se describen las tablas y sus relaciones principales.
-
-## Flujos de Trabajo en el Back-End
-
-## Integración con el Front-End
 
 ## Tecnologías Utilizadas
 - Editor de código: Intellij IDEA 
 - BBDD: Derby Embebido
 
-## Pruebas y Calidad
 
 
