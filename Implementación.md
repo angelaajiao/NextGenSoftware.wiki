@@ -7,6 +7,71 @@ El sistema sigue una arquitectura en capas, diseñada para separar las responsab
 
 ## Estructura del Código
 
+```plaintext
+NextGenSoftware/
+├── .idea            
+├── RepartoDomicilio 
+│   └── src/     # Código fuente del proyecto
+│       ├── main/           
+│       │   ├── java/es/uclm/repartodomicilio/
+│       │   │                 ├── business 
+│       │   │                 │    ├── controller
+│       │   │                 │    │   ├── GestorClientes.java
+│       │   │                 │    │   ├── GestorLogin.java
+│       │   │                 │    │   ├── GestorPedidos.java
+│       │   │                 │    │   ├── GestorRegistrar.java
+│       │   │                 │    │   ├── GestorRepartos.java
+│       │   │                 │    │   └── GestorRestaurantes.java
+│       │   │                 │    ├── entity   
+│       │   │                 │    │   ├── CartaMenu.java
+│       │   │                 │    │   ├── Cliente.java
+│       │   │                 │    │   ├── CodigoPostal.java
+│       │   │                 │    │   ├── Direccion.java
+│       │   │                 │    │   ├── EstadoPedido.java
+│       │   │                 │    │   ├── ItemMenu.java
+│       │   │                 │    │   ├── ItemMenu2.java
+│       │   │                 │    │   ├── Login.java
+│       │   │                 │    │   ├── MetodoPago.java
+│       │   │                 │    │   ├── Pago.java
+│       │   │                 │    │   ├── Pedido.java
+│       │   │                 │    │   ├── Register.java
+│       │   │                 │    │   ├── Repartidor.java
+│       │   │                 │    │   ├── Restaurante.java
+│       │   │                 │    │   ├── ServicioEntrega.java
+│       │   │                 │    │   ├── TipoItemMenu.java
+│       │   │                 │    │   └── Usuario.java
+│       │   │                 │    └── persistence
+│       │   │                 │        ├── ClienteDAO.java
+│       │   │                 │        ├── RepartidorDAO.java 
+│       │   │                 │        └── RestauranteDAO.java
+│       │   │                 ├── RepartoDomicilioApplication.java
+│       │   │                 └── ServletInitializer.java
+│       │   └── resources  
+│       │       ├── templates
+│       │       │   ├── Login.html
+│       │       │   ├── Registro.html
+│       │       │   ├── Repartidor.html
+│       │       │   ├── Restaurante.html
+│       │       │   ├── VistaCliente.html
+│       │       │   ├── VistaRepartidor.html
+│       │       │   ├── VistaRestuarante.html
+│       │       │   ├── listarRestaurantes.html
+│       │       │   ├── perfilRepartidor.html
+│       │       │   ├── registradoCliente.html
+│       │       │   ├── registroCliente.html
+│       │       │   ├── resultLogin.html
+│       │       │   ├── resultRepartidor.html
+│       │       │   ├── resultRestaurante.html
+│       │       │   └── serviciosEntregasRepartidor.html
+│       │       └── application.properties
+│       │       
+│       └── test/java/es/uclm/repartodomicilio/  # Pruebas y test unitarios
+│                             └── RepartoDomicilioApplicationTests.java           
+│      
+│           
+├── .gitignore               
+└── README.md  
+
 ## Descripción de Carpetas Principales
 
 ## Descripción de Módulos Clave
