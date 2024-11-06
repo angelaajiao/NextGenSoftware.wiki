@@ -1,4 +1,4 @@
-## Arquitectura del Sistema
+## Arquitectura del Sistema 
 El sistema sigue una arquitectura en capas, diseñada para separar las responsabilidades en el back-end de manera modular. Esta separación facilita el mantenimiento, la escalabilidad y la seguridad del sistema.
 
 - **Capa de presentación**: Interactúa con la capa de negocio a través de una API, sirviendo como intermediario entre el cliente y el servidor.
